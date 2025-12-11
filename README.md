@@ -80,7 +80,7 @@ If your Node.js or npm versions do not match the recommended versions:
 1. **Clone the Repository**:
 
    ```bash
-   git clone https://github.com/prathamm-k/CodeLab-Collaborative-Code-Editor.git
+   git clone https://github.com/brundhantej/CodeLab.git
    cd codelab
    ```
 
@@ -185,7 +185,6 @@ This project is open source and available under the MIT License.
 
 ## Acknowledgments
 
-- Built by Pratham
 - Powered by CodeMirror for the code editor
 - Socket.IO for real-time communication
 - React for the frontend framework
